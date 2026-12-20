@@ -1022,3 +1022,351 @@ GAUGE RISK
     }
 
 }
+/* HEADER DU AN iSHRIMP AI */
+
+
+/* =========================================
+   HEADER iSHRIMP AI - OCEAN BLUE DESIGN
+   ========================================= */
+
+.project-header {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 30px 35px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+
+    background: linear-gradient(
+        120deg,
+        #052f50 0%,
+        #075985 48%,
+        #087fae 100%
+    );
+
+    box-shadow: 0 8px 24px rgba(0, 55, 90, 0.22);
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+/* Ánh sáng trang trí nền */
+
+.project-header::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    top: -180px;
+    right: -80px;
+    border-radius: 50%;
+    background: rgba(83, 220, 255, 0.12);
+    pointer-events: none;
+}
+
+.project-header::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    bottom: -200px;
+    left: -80px;
+    border-radius: 50%;
+    background: rgba(83, 220, 255, 0.10);
+    pointer-events: none;
+}
+
+.project-header > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Tên trường */
+
+.school-name {
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #d8f5ff;
+
+    padding: 9px 20px;
+    margin-bottom: 20px;
+
+    border: 1px solid rgba(255,255,255,0.22);
+    border-radius: 30px;
+    background: rgba(255,255,255,0.09);
+}
+
+/* Tên lĩnh vực */
+
+.project-title {
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+/* Tên dự án */
+
+.project-name {
+    font-size: 43px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #67e4f7;
+    margin: 5px 0 8px;
+
+    text-shadow: 0 2px 12px rgba(0,0,0,0.18);
+}
+
+/* Mô tả dự án */
+
+.project-description {
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #d8f0fa;
+    margin-top: 10px;
+}
+
+/* Khu vực học sinh và giáo viên */
+
+.project-members {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 18px;
+
+    margin-top: 25px;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255,255,255,0.25);
+}
+
+/* Hai khung thông tin */
+
+.project-members > div {
+    flex: 1 1 260px;
+    max-width: 360px;
+    text-align: left;
+
+    padding: 16px 20px;
+
+    background: rgba(255,255,255,0.96);
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+}
+
+/* Tiêu đề thông tin */
+
+.project-members strong {
+    display: block;
+    color: #075985;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+/* Nội dung thông tin */
+
+.project-members p {
+    color: #29485d;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 5px 0;
+}
+
+/* Tối ưu điện thoại */
+
+@media (max-width: 768px) {
+
+    .project-header {
+        padding: 24px 15px;
+        border-radius: 12px;
+    }
+
+    .school-name {
+        font-size: 12px;
+        letter-spacing: 0.3px;
+        padding: 8px 12px;
+    }
+
+    .project-title {
+        font-size: 25px;
+    }
+
+    .project-name {
+        font-size: 34px;
+    }
+
+    .project-description {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .project-members {
+        gap: 12px;
+    }
+
+    .project-members > div {
+        flex: 1 1 100%;
+        max-width: 100%;
+        text-align: center;
+    }
+}
+
+/* ==========================================
+   FIX FONT & REDESIGN PROJECT INFORMATION
+   ========================================== */
+
+/* Đồng bộ font toàn bộ phần đầu trang */
+.project-header,
+.project-header * {
+    font-family: "Segoe UI", Arial, sans-serif !important;
+    box-sizing: border-box;
+}
+
+/* Khu vực chứa hai thẻ */
+.project-members {
+    display: flex !important;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 22px !important;
+    margin-top: 25px !important;
+    padding-top: 22px !important;
+    border-top: 1px solid rgba(255,255,255,0.25);
+}
+
+/* Thiết kế thẻ học sinh và giáo viên */
+.project-members > div {
+    position: relative;
+    flex: 0 1 340px !important;
+    max-width: 380px !important;
+    min-height: 125px;
+
+    padding: 20px 24px 18px 27px !important;
+    text-align: left !important;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #eaf7fc
+    ) !important;
+
+    border: 1px solid #b8e2f2 !important;
+    border-left: 5px solid #20b8df !important;
+    border-radius: 14px !important;
+
+    box-shadow:
+        0 5px 16px rgba(0, 25, 55, 0.15),
+        inset 0 1px 0 #ffffff;
+
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+/* Hiệu ứng khi rê chuột */
+.project-members > div:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 22px rgba(0, 40, 75, 0.20);
+}
+
+/* Tiêu đề từng thẻ */
+.project-members strong {
+    display: flex !important;
+    align-items: center;
+    gap: 9px;
+
+    color: #075985 !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.5px;
+
+    margin-bottom: 13px !important;
+}
+
+/* Biểu tượng học sinh */
+.project-members > div:first-child strong::before {
+    content: "♙";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+
+    background: #d4f2fb;
+    color: #087fae;
+    font-size: 21px;
+}
+
+/* Biểu tượng giáo viên */
+.project-members > div:last-child strong::before {
+    content: "✦";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+
+    background: #d4f2fb;
+    color: #087fae;
+    font-size: 19px;
+}
+
+/* Nội dung tên */
+.project-members p {
+    color: #24485e !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    line-height: 1.65 !important;
+
+    margin: 5px 0 !important;
+}
+
+/* Tên học sinh và giáo viên */
+.project-members p:first-of-type {
+    font-weight: 600 !important;
+}
+
+/* Hiển thị trên điện thoại */
+@media (max-width: 768px) {
+
+    .project-members {
+        gap: 14px !important;
+    }
+
+    .project-members > div {
+        flex: 1 1 100% !important;
+        max-width: 100% !important;
+        min-height: auto;
+        padding: 17px 18px !important;
+    }
+
+    .project-members strong {
+        font-size: 13px !important;
+    }
+
+    .project-members p {
+        font-size: 14px !important;
+    }
+}
+
+/* Tăng kích thước họ tên học sinh và giáo viên */
+.project-members p {
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    line-height: 1.7 !important;
+}
+
+/* Riêng trên điện thoại */
+@media (max-width: 768px) {
+    .project-members p {
+        font-size: 15px !important;
+    }
+}
